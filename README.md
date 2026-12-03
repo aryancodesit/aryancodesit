@@ -85,11 +85,11 @@ I am a final-year B.Tech Computer Science student at VIT Bhopal University, spec
 ### 🚨 Latest Threat Intel & Advisories
 
 <!-- THREAT_FEED:START -->
-- [Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes](https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html)
-- [WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
-- [Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
-- [Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers&#39; API Keys](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
-- [Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
+- [How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks](https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html)
+- [Patches Take Weeks, Here&#39;s What to Do Until Then](https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html)
+- [Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html)
+- [Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies](https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html)
+- [NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)
 <!-- THREAT_FEED:END -->
 
 ---
